@@ -1,4 +1,4 @@
-# AhannAI Hulp op afstand â€“ Gemini CLI-extensie
+# AhannAI Hulp op afstand – Gemini CLI-extensie
 
 [![mcptry](https://mcptry.com/badge/com.ahannai/hulp-op-afstand)](https://mcptry.com/servers/com.ahannai/hulp-op-afstand)
 
@@ -14,8 +14,8 @@ gemini extensions install https://github.com/xdreamerz/ahannai-hulp-op-afstand-g
 
 ## Tools
 
-- `hulp_op_afstand_info` â€“ uitleg en actuele prijs
-- `hulp_aanvragen` â€“ startlink; de klant rondt zelf af op ahannai.com
+- `hulp_op_afstand_info` – uitleg en actuele prijs
+- `hulp_aanvragen` – startlink; de klant rondt zelf af op ahannai.com
 
 Meer informatie: https://ahannai.com/hulp-op-afstand/ai-assistent/
 Contact: info@marketmojo.nl
