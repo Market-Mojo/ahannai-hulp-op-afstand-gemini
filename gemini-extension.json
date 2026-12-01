@@ -1,0 +1,12 @@
+{
+  "name": "ahannai-hulp-op-afstand",
+  "version": "1.0.2",
+  "description": "AhannAI Hulp op afstand: computerhulp op afstand (NL). Uitleg, actuele prijs en startlink. Alleen-lezen.",
+  "contextFileName": "GEMINI.md",
+  "mcpServers": {
+    "ahannai-hulp-op-afstand": {
+      "httpUrl": "https://ahannai.com/mcp",
+      "timeout": 15000
+    }
+  }
+}
