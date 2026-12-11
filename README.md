@@ -9,7 +9,7 @@ Geen account of sleutel nodig; de server slaat niets op.
 ## Installeren
 
 ```bash
-gemini extensions install https://github.com/xdreamerz/ahannai-hulp-op-afstand-gemini
+gemini extensions install https://github.com/Market-Mojo/ahannai-hulp-op-afstand-gemini
 ```
 
 ## Tools
